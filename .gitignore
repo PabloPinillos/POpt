@@ -1,0 +1,8 @@
+portfolios/
+.vscode
+.idea
+*.sqlite
+*.pyc
+.pytest_cache/
+.venv/
+

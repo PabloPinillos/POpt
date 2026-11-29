@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "popt"
+version = "0.1.0"
+description = "Interactive TUI portfolio allocation tool using Monte Carlo simulations, CVaR risk metrics, and EUR-denominated historical market data."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scipy>=1.12",
+    "yfinance>=0.2.50",
+    "textual>=1.0",
+    "textual-image>=0.14",
+    "textual-plotext>=1.0",
+    "plotext>=5.2",
+    "matplotlib>=3.8",
+    "plotly>=6.0",
+    "pyyaml>=6.0",
+    "tomli-w>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+popt = "popt.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
