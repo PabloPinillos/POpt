@@ -1,4 +1,4 @@
-# popt
+# POpt - (Awesome) Portfolio Optimizer TUI
 
 Interactive TUI financial portfolio allocation tool using EUR-denominated historical market data (`yfinance` + local SQLite cache), CVaR risk metrics, and Monte Carlo buy-only cash allocation.
 
